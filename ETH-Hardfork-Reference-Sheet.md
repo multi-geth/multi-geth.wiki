@@ -1,4 +1,4 @@
-# Ethereum Hardforks
+# Ethereum (Foundation) Hardforks
 
 https://github.com/ethereum/EIPs/search?q=Hardfork&unscoped_q=Hardfork
 
